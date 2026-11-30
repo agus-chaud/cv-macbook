@@ -14,7 +14,7 @@ describe('texto de Sobre mí', () => {
   const { data, body } = splitFrontmatter(markdown);
 
   test('tiene la línea de presentación y el gancho', () => {
-    expect(data.tagline).toBe('Data Scientist, Data Engineer y AI Engineer.');
+    expect(data.tagline).toBe('Data Engineer y Data Scientist.');
     expect(data.hook).toMatch(/^Docente de IA aplicada y tutor de tesis en ITBA\./);
   });
 
@@ -78,7 +78,7 @@ describe('CV en inglés (S-11)', () => {
   const headings = (text: string) => [...text.matchAll(/^## (.+?)\r?$/gm)].map((m) => m[1]);
 
   test('tiene la línea de presentación y el gancho', () => {
-    expect(data.tagline).toBe('Data Scientist, Data Engineer and AI Engineer.');
+    expect(data.tagline).toBe('Data Engineer and Data Scientist.');
     expect(data.hook).toMatch(/^Applied AI lecturer and thesis advisor at ITBA\./);
   });
 
