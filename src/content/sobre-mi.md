@@ -25,12 +25,13 @@ Los tenés con más detalle en la app [**Proyectos**](#abrir-proyectos) de este 
 
 ## Habilidades
 
-- **LLMs y agentes:** LangGraph, MCP, APIs de Anthropic y OpenAI, evals con golden sets, guardrails, context engineering, diseño de skills.
-- **Python:** pandas, NumPy, scikit-learn, PyTorch, pytest.
+- **Data Engineering:** SQL, Airflow, dbt, PySpark, Databricks (Delta Lake, Medallion, COPY INTO, MERGE), Polars, cargas idempotentes e incrementales.
+- **Bases de datos y almacenamiento:** PostgreSQL, DuckDB, Delta Lake, arquitectura lakehouse.
 - **Machine Learning y estadística:** clasificación, regresión, scoring, calibración, inferencia, A/B testing, modelado bayesiano (PyMC).
-- **Datos:** SQL, DuckDB, dbt, PySpark, Databricks, Airflow.
-- **Producción y cloud:** FastAPI, Docker, AWS.
+- **Python:** pandas, Polars, NumPy, scikit-learn, pytest.
+- **Producción y cloud:** Docker, FastAPI, AWS.
 - **BI:** Power BI, Qlik Sense.
+- **IA aplicada:** LLMs, MCP y agentes.
 
 ## Formación
 

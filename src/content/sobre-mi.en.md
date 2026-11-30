@@ -25,12 +25,13 @@ You can find them in more detail in the [**Proyectos**](#abrir-proyectos) app on
 
 ## Skills
 
-- **LLMs and agents:** LangGraph, MCP, Anthropic and OpenAI APIs, evals with golden sets, guardrails, context engineering, skill design.
-- **Python:** pandas, NumPy, scikit-learn, PyTorch, pytest.
+- **Data engineering:** SQL, Airflow, dbt, PySpark, Databricks (Delta Lake, Medallion, COPY INTO, MERGE), Polars, idempotent and incremental loads.
+- **Databases and storage:** PostgreSQL, DuckDB, Delta Lake, lakehouse architecture.
 - **Machine learning and statistics:** classification, regression, scoring, calibration, inference, A/B testing, Bayesian modeling (PyMC).
-- **Data:** SQL, DuckDB, dbt, PySpark, Databricks, Airflow.
-- **Production and cloud:** FastAPI, Docker, AWS.
+- **Python:** pandas, Polars, NumPy, scikit-learn, pytest.
+- **Production and cloud:** Docker, FastAPI, AWS.
 - **BI:** Power BI, Qlik Sense.
+- **Applied AI:** LLMs, MCP and agents.
 
 ## Education
 
