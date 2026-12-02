@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-12-02",
   "repos": {
     "total": 26,
     "public": 22,
@@ -360,6 +360,17 @@
       ]
     },
     {
+      "id": "pyspark",
+      "name": "PySpark",
+      "category": "datos",
+      "repos": 3,
+      "since": 2026,
+      "projects": [
+        "ecommerce-dlt",
+        "medallion-publicidad-databricks"
+      ]
+    },
+    {
       "id": "sqlalchemy",
       "name": "SQLAlchemy",
       "category": "datos",
@@ -368,16 +379,6 @@
       "projects": [
         "scoring-crediticio",
         "student-lakehouse"
-      ]
-    },
-    {
-      "id": "pyspark",
-      "name": "PySpark",
-      "category": "datos",
-      "repos": 2,
-      "since": 2026,
-      "projects": [
-        "ecommerce-dlt"
       ]
     },
     {
