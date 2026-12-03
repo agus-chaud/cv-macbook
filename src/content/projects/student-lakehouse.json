@@ -46,19 +46,19 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 106386
+        "bytes": 111418
       },
       {
         "name": "Jupyter Notebook",
         "bytes": 102941
       },
       {
-        "name": "Dockerfile",
-        "bytes": 357
+        "name": "Shell",
+        "bytes": 2630
       },
       {
-        "name": "Shell",
-        "bytes": 101
+        "name": "Dockerfile",
+        "bytes": 503
       }
     ],
     "topics": [],

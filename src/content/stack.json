@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "repos": {
-    "total": 26,
-    "public": 22,
+    "total": 27,
+    "public": 23,
     "private": 4,
     "since": "2024-09"
   },
@@ -11,7 +11,7 @@
       "id": "python",
       "name": "Python",
       "category": "lenguajes",
-      "repos": 21,
+      "repos": 22,
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
@@ -64,7 +64,7 @@
       "id": "jupyter",
       "name": "Jupyter",
       "category": "ml",
-      "repos": 16,
+      "repos": 17,
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
@@ -326,6 +326,18 @@
       "projects": []
     },
     {
+      "id": "databricks",
+      "name": "Databricks",
+      "category": "datos",
+      "repos": 5,
+      "since": 2026,
+      "projects": [
+        "ecommerce-dlt",
+        "governance-databricks",
+        "medallion-publicidad-databricks"
+      ]
+    },
+    {
       "id": "fastapi",
       "name": "FastAPI",
       "category": "datos",
@@ -335,18 +347,6 @@
         "lead-scoring",
         "rag-libro-agentes",
         "scoring-crediticio"
-      ]
-    },
-    {
-      "id": "databricks",
-      "name": "Databricks",
-      "category": "datos",
-      "repos": 4,
-      "since": 2026,
-      "projects": [
-        "ecommerce-dlt",
-        "governance-databricks",
-        "medallion-publicidad-databricks"
       ]
     },
     {
@@ -363,7 +363,7 @@
       "id": "pyspark",
       "name": "PySpark",
       "category": "datos",
-      "repos": 3,
+      "repos": 4,
       "since": 2026,
       "projects": [
         "ecommerce-dlt",
@@ -378,6 +378,17 @@
       "since": 2026,
       "projects": [
         "scoring-crediticio",
+        "student-lakehouse"
+      ]
+    },
+    {
+      "id": "duckdb",
+      "name": "DuckDB",
+      "category": "datos",
+      "repos": 2,
+      "since": 2026,
+      "projects": [
+        "marketing-mix-modelling",
         "student-lakehouse"
       ]
     },
@@ -441,16 +452,6 @@
       ]
     },
     {
-      "id": "duckdb",
-      "name": "DuckDB",
-      "category": "datos",
-      "repos": 1,
-      "since": 2026,
-      "projects": [
-        "marketing-mix-modelling"
-      ]
-    },
-    {
       "id": "polars",
       "name": "Polars",
       "category": "datos",
@@ -492,7 +493,7 @@
       "id": "claude-code",
       "name": "Claude Code",
       "category": "ia",
-      "repos": 24,
+      "repos": 25,
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
@@ -658,6 +659,17 @@
       "projects": []
     },
     {
+      "id": "pytest",
+      "name": "pytest",
+      "category": "calidad",
+      "repos": 4,
+      "since": 2026,
+      "projects": [
+        "lead-scoring",
+        "rag-libro-agentes"
+      ]
+    },
+    {
       "id": "playwright",
       "name": "Playwright",
       "category": "calidad",
@@ -668,21 +680,10 @@
       ]
     },
     {
-      "id": "pytest",
-      "name": "pytest",
-      "category": "calidad",
-      "repos": 3,
-      "since": 2026,
-      "projects": [
-        "lead-scoring",
-        "rag-libro-agentes"
-      ]
-    },
-    {
       "id": "ruff",
       "name": "ruff",
       "category": "calidad",
-      "repos": 2,
+      "repos": 3,
       "since": 2026,
       "projects": []
     },
