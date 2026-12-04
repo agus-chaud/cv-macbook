@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "repos": {
     "total": 27,
     "public": 23,
@@ -382,6 +382,14 @@
       ]
     },
     {
+      "id": "delta-lake",
+      "name": "Delta Lake",
+      "category": "datos",
+      "repos": 2,
+      "since": 2026,
+      "projects": []
+    },
+    {
       "id": "duckdb",
       "name": "DuckDB",
       "category": "datos",
@@ -432,14 +440,6 @@
       "projects": [
         "marketing-mix-modelling"
       ]
-    },
-    {
-      "id": "delta-lake",
-      "name": "Delta Lake",
-      "category": "datos",
-      "repos": 1,
-      "since": 2026,
-      "projects": []
     },
     {
       "id": "delta-live-tables",
