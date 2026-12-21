@@ -3,6 +3,8 @@
 Un CV con forma de **sistema operativo de escritorio mac**: pantalla de acceso, ventanas,
 dock,  proyectos que se abren en un navegador interno, el CV como documento y notas.
 
+Basado en [pol-os-template](https://github.com/polmarza/pol-os-template), de Pol Marzà.
+
 ## Qué incluye
 
 - **Proyectos**: una carpeta con mis proyectos, su detalle, capturas  y un **Navegador** interno que los abre en una ventana.

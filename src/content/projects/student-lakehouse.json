@@ -1,25 +1,25 @@
 {
   "name": "Lakehouse NYC Taxi",
   "domain": "github.com/agus-chaud/student-lakehouse",
-  "description": "Un lakehouse local que limpia los viajes de taxi de Nueva York y los resume en tablas de negocio.",
-  "summary": "Pipeline Bronze → Silver → Gold orquestado con Airflow, sobre MinIO y PostgreSQL.",
+  "description": "Un lakehouse que procesa todos los viajes en taxi de Nueva York de 2024 y los deja en tablas listas para consultar.",
+  "summary": "Pipeline Bronze → Silver → Gold orquestado con Airflow, con dbt encima y una parte de streaming con Kafka y Flink.",
   "details": [
-    "Toma los viajes de taxi de Nueva York de enero de 2024, los guarda crudos en MinIO (API S3), los limpia y termina con 6 tablas Gold en MinIO y PostgreSQL: demanda por hora, zonas, propinas, resumen diario, ingresos por forma de pago y rutas.",
+    "Procesa los 35,6 M de viajes de 2024 en 12 ejecuciones mensuales de Airflow. Cada carga reemplaza su mes completo, así que volver a correrla no duplica datos.",
     "Un DAG de Airflow en tres tareas (Bronze, Silver y Gold) con reintentos. Cada capa guarda su resultado en S3 y la siguiente lo lee de ahí, así que una capa se puede volver a ejecutar sin repetir las anteriores.",
     "Lee el Parquet por grupos de filas para acotar la memoria, y compara la misma transformación en pandas y en Polars: Polars tarda cerca de un 25 % menos en Silver y usa unos 800 MB de pico en vez de 1.150 MB."
   ],
   "highlights": [
     {
-      "value": "2,7 M",
-      "label": "viajes limpios; 240.464 descartados"
+      "value": "35,6 M",
+      "label": "viajes de 2024"
     },
     {
-      "value": "6",
-      "label": "tablas Gold"
+      "value": "21",
+      "label": "tests de dbt"
     },
     {
       "value": "−25 %",
-      "label": "tiempo de Silver con Polars"
+      "label": "tiempo de limpieza con Polars"
     }
   ],
   "stack": [
@@ -29,7 +29,11 @@
     "PyArrow",
     "Airflow",
     "PostgreSQL",
-    "S3 (boto3)"
+    "MinIO (compatible con S3)",
+    "dbt",
+    "DuckDB",
+    "Apache Kafka",
+    "Flink SQL"
   ],
   "repo": "agus-chaud/student-lakehouse",
   "colors": {
