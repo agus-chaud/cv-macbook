@@ -40,7 +40,18 @@
         "bytes": 7561
       }
     ],
-    "topics": [],
+    "topics": [
+      "auto-loader",
+      "cdc",
+      "data-engineering",
+      "data-quality",
+      "databricks",
+      "delta-live-tables",
+      "medallion-architecture",
+      "pyspark",
+      "showcase",
+      "unity-catalog"
+    ],
     "license": null
   }
 }

@@ -50,10 +50,12 @@
       }
     ],
     "topics": [
+      "credit-risk",
       "credit-scoring",
       "fastapi",
       "llm",
       "machine-learning",
+      "python",
       "scikit-learn",
       "showcase",
       "streamlit"

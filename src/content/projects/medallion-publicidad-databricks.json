@@ -51,7 +51,19 @@
         "bytes": 544128
       }
     ],
-    "topics": [],
+    "topics": [
+      "adtech",
+      "data-engineering",
+      "data-quality",
+      "databricks",
+      "delta-lake",
+      "etl",
+      "medallion-architecture",
+      "pyspark",
+      "showcase",
+      "sql",
+      "unity-catalog"
+    ],
     "license": null
   }
 }

@@ -41,7 +41,15 @@
         "bytes": 15700
       }
     ],
-    "topics": [],
+    "topics": [
+      "access-control",
+      "data-governance",
+      "databricks",
+      "delta-sharing",
+      "pii",
+      "sql",
+      "unity-catalog"
+    ],
     "license": null
   }
 }

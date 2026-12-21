@@ -46,7 +46,7 @@
     "languages": [
       {
         "name": "Python",
-        "bytes": 135531
+        "bytes": 141076
       },
       {
         "name": "Jupyter Notebook",
@@ -54,14 +54,29 @@
       },
       {
         "name": "Shell",
-        "bytes": 2630
+        "bytes": 2866
       },
       {
         "name": "Dockerfile",
         "bytes": 503
       }
     ],
-    "topics": [],
+    "topics": [
+      "airflow",
+      "data-engineering",
+      "data-pipeline",
+      "dbt",
+      "docker",
+      "duckdb",
+      "flink",
+      "kafka",
+      "lakehouse",
+      "medallion-architecture",
+      "minio",
+      "polars",
+      "postgresql",
+      "python"
+    ],
     "license": null
   }
 }

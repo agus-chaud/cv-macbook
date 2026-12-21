@@ -52,12 +52,15 @@
       }
     ],
     "topics": [
+      "analytics-engineering",
       "bayesian",
       "dbt",
       "duckdb",
       "marketing-mix-modeling",
       "pymc",
-      "showcase"
+      "python",
+      "showcase",
+      "sql"
     ],
     "license": null
   }

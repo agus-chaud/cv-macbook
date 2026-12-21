@@ -69,7 +69,8 @@
       "astro",
       "cloudflare-workers",
       "portfolio",
-      "svelte"
+      "svelte",
+      "typescript"
     ],
     "license": "MIT"
   }

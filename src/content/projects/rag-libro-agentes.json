@@ -65,6 +65,7 @@
       "fastapi",
       "langchain",
       "llm",
+      "llm-evaluation",
       "nextjs",
       "rag",
       "showcase"

@@ -46,7 +46,14 @@
         "bytes": 192
       }
     ],
-    "topics": [],
+    "topics": [
+      "ab-testing",
+      "hypothesis-testing",
+      "marketing-analytics",
+      "python",
+      "scipy",
+      "statistics"
+    ],
     "license": null
   }
 }

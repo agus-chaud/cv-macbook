@@ -1,10 +1,32 @@
 {
-  "generatedAt": "2026-11-11",
+  "generatedAt": "2026-12-21",
   "repos": [
+    {
+      "name": "utn-databricks",
+      "url": "https://github.com/agus-chaud/utn-databricks",
+      "description": "Scheduled Databricks pipeline: 165K ad impressions from raw files to 8 business answers, with 12 quality checks that stop the job when data is wrong.",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-01T15:49:52Z",
+      "archived": false
+    },
+    {
+      "name": "Bot-de-Trading",
+      "url": "https://github.com/agus-chaud/Bot-de-Trading",
+      "description": "Market data pipeline and paper-trading simulator: US and Argentine prices collected, validated and stored on a schedule, with 600+ tests and CI.",
+      "homepage": "https://web-pearl-theta-64.vercel.app",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-11-11T17:59:22Z",
+      "archived": false
+    },
     {
       "name": "Lead_Scoring",
       "url": "https://github.com/agus-chaud/Lead_Scoring",
-      "description": null,
+      "description": "Ranks sales leads by purchase probability (ROC AUC 0.91 on 2,722 unseen leads), served through a FastAPI API, an MCP server and a LangGraph agent.",
       "homepage": null,
       "language": "Jupyter Notebook",
       "stars": 0,
@@ -15,8 +37,8 @@
     {
       "name": "scoring-crediticio",
       "url": "https://github.com/agus-chaud/scoring-crediticio",
-      "description": "Credit risk scoring engine",
-      "homepage": null,
+      "description": "Credit risk engine that estimates the expected loss of each loan (PD, EAD and LGD), with a FastAPI service and a live Streamlit dashboard.",
+      "homepage": "https://aa-scoring-crediticio.onrender.com",
       "language": "Jupyter Notebook",
       "stars": 0,
       "forks": 0,
@@ -26,7 +48,7 @@
     {
       "name": "marketing-mix-modelling",
       "url": "https://github.com/agus-chaud/marketing-mix-modelling",
-      "description": null,
+      "description": "Which marketing channels are worth the money? Bayesian marketing mix model on DuckDB + dbt. For a simulated neobank, its budget plan adds 227 sign-ups a week at the same spend.",
       "homepage": null,
       "language": "Jupyter Notebook",
       "stars": 0,
@@ -37,12 +59,23 @@
     {
       "name": "RAG-libro-agentes",
       "url": "https://github.com/agus-chaud/RAG-libro-agentes",
-      "description": null,
+      "description": "Chat with a technical book: answers stream with their source pages. RAG with LangChain, FAISS, FastAPI and Next.js, measured with a 10-question evaluation.",
       "homepage": null,
       "language": "Python",
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-05-21T16:20:07Z",
+      "archived": false
+    },
+    {
+      "name": "Ecommerce-Data-Pipeline-con-DLT",
+      "url": "https://github.com/agus-chaud/Ecommerce-Data-Pipeline-con-DLT",
+      "description": "Declarative e-commerce pipeline on Databricks: incremental ingestion with Auto Loader, customer changes with CDC, and a quarantine table for bad orders.",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-05-06T15:35:06Z",
       "archived": false
     }
   ]
