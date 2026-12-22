@@ -1,6 +1,61 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "repos": [
+    {
+      "name": "RAG-libro-agentes",
+      "url": "https://github.com/agus-chaud/RAG-libro-agentes",
+      "description": "Chat with a technical book: answers stream with their source pages. RAG with LangChain, FAISS, FastAPI and Next.js, measured with a 10-question evaluation.",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:39Z",
+      "archived": false
+    },
+    {
+      "name": "marketing-mix-modelling",
+      "url": "https://github.com/agus-chaud/marketing-mix-modelling",
+      "description": "Which marketing channels are worth the money? Bayesian marketing mix model on DuckDB + dbt. For a simulated neobank, its budget plan adds 227 sign-ups a week at the same spend.",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:31Z",
+      "archived": false
+    },
+    {
+      "name": "Lead_Scoring",
+      "url": "https://github.com/agus-chaud/Lead_Scoring",
+      "description": "Ranks sales leads by purchase probability (ROC AUC 0.91 on 2,722 unseen leads), served through a FastAPI API, an MCP server and a LangGraph agent.",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:27Z",
+      "archived": false
+    },
+    {
+      "name": "Ecommerce-Data-Pipeline-con-DLT",
+      "url": "https://github.com/agus-chaud/Ecommerce-Data-Pipeline-con-DLT",
+      "description": "Declarative e-commerce pipeline on Databricks: incremental ingestion with Auto Loader, customer changes with CDC, and a quarantine table for bad orders.",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:20Z",
+      "archived": false
+    },
+    {
+      "name": "Bot-de-Trading",
+      "url": "https://github.com/agus-chaud/Bot-de-Trading",
+      "description": "Market data pipeline and paper-trading simulator: US and Argentine prices collected, validated and stored on a schedule, with 600+ tests and CI.",
+      "homepage": "https://web-pearl-theta-64.vercel.app",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:12Z",
+      "archived": false
+    },
     {
       "name": "utn-databricks",
       "url": "https://github.com/agus-chaud/utn-databricks",
@@ -13,28 +68,6 @@
       "archived": false
     },
     {
-      "name": "Bot-de-Trading",
-      "url": "https://github.com/agus-chaud/Bot-de-Trading",
-      "description": "Market data pipeline and paper-trading simulator: US and Argentine prices collected, validated and stored on a schedule, with 600+ tests and CI.",
-      "homepage": "https://web-pearl-theta-64.vercel.app",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-11-11T17:59:22Z",
-      "archived": false
-    },
-    {
-      "name": "Lead_Scoring",
-      "url": "https://github.com/agus-chaud/Lead_Scoring",
-      "description": "Ranks sales leads by purchase probability (ROC AUC 0.91 on 2,722 unseen leads), served through a FastAPI API, an MCP server and a LangGraph agent.",
-      "homepage": null,
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-10-24T15:27:22Z",
-      "archived": false
-    },
-    {
       "name": "scoring-crediticio",
       "url": "https://github.com/agus-chaud/scoring-crediticio",
       "description": "Credit risk engine that estimates the expected loss of each loan (PD, EAD and LGD), with a FastAPI service and a live Streamlit dashboard.",
@@ -43,39 +76,6 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-10-22T19:19:18Z",
-      "archived": false
-    },
-    {
-      "name": "marketing-mix-modelling",
-      "url": "https://github.com/agus-chaud/marketing-mix-modelling",
-      "description": "Which marketing channels are worth the money? Bayesian marketing mix model on DuckDB + dbt. For a simulated neobank, its budget plan adds 227 sign-ups a week at the same spend.",
-      "homepage": null,
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-10-20T13:36:14Z",
-      "archived": false
-    },
-    {
-      "name": "RAG-libro-agentes",
-      "url": "https://github.com/agus-chaud/RAG-libro-agentes",
-      "description": "Chat with a technical book: answers stream with their source pages. RAG with LangChain, FAISS, FastAPI and Next.js, measured with a 10-question evaluation.",
-      "homepage": null,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-05-21T16:20:07Z",
-      "archived": false
-    },
-    {
-      "name": "Ecommerce-Data-Pipeline-con-DLT",
-      "url": "https://github.com/agus-chaud/Ecommerce-Data-Pipeline-con-DLT",
-      "description": "Declarative e-commerce pipeline on Databricks: incremental ingestion with Auto Loader, customer changes with CDC, and a quarantine table for bad orders.",
-      "homepage": null,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-05-06T15:35:06Z",
       "archived": false
     }
   ]
