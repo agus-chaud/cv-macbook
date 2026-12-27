@@ -8,6 +8,7 @@
   import DesktopIcon from './DesktopIcon.svelte';
   import Dock from './Dock.svelte';
   import MenuBar from './MenuBar.svelte';
+  import Welcome from './Welcome.svelte';
   import type { Action, MenuContext } from '../menus';
   import { browserView } from '../stores/browser.svelte';
   import { prefs } from '../stores/prefs.svelte';
@@ -68,6 +69,9 @@
 <div class="desktop" data-testid="desktop" onpointerdown={onbackground}>
   <MenuBar {appName} ctx={menuCtx} onaction={onmenuaction} />
 
+  <!-- Detrás de los iconos y de las ventanas: es lo primero que se lee al entrar (S-14). -->
+  <div class="welcome"><Welcome {onopen} /></div>
+
   <div class="icons" role="group" aria-label="Escritorio">
     {#each items as item (item.id)}
       <DesktopIcon
@@ -113,6 +117,19 @@
     from {
       opacity: 0;
     }
+  }
+  /* Entre la barra de menú y el dock, y sin llegar a las dos columnas de iconos de la derecha. */
+  .welcome {
+    position: absolute;
+    top: calc(var(--menubar-h) + env(safe-area-inset-top, 0px) + 14px);
+    bottom: 96px;
+    /* El relleno deja sitio a la sombra de la tarjeta, que el desplazamiento recortaría. */
+    left: calc(clamp(16px, 5vw, 72px) - 16px);
+    width: calc(min(460px, 100vw - 260px) + 32px);
+    padding-inline: 16px;
+    display: grid;
+    align-content: safe center;
+    overflow-y: auto;
   }
   /* Columnas desde la derecha, como en macOS. */
   .icons {

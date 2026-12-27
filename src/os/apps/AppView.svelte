@@ -28,7 +28,7 @@
   <Mail />
 {:else if target.app === 'about'}
   {#await import('./about/About.svelte') then { default: About }}
-    <About {about} />
+    <About {about} initial={target.arg ?? null} {nav} />
   {/await}
 {:else if target.app === 'stack'}
   {#await import('./stack/Stack.svelte') then { default: Stack }}

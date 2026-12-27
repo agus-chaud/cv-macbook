@@ -1,14 +1,30 @@
 <script lang="ts">
+  import { untrack } from 'svelte';
   import { PERSONA } from '../../../content/persona';
   import { CV_VERSIONS, appLinkTarget, pdfFileName, type CvLang } from '../../../lib/cv';
   import { UI_SVG } from '../../icons';
   import type { AboutData } from '../../items';
   import { dispatch } from '../../stores/os-actions';
 
-  let { about }: { about: AboutData } = $props();
+  interface Props {
+    about: AboutData;
+    /** Idioma con el que se abre (la bienvenida en inglés pide `en`, S-14); sin él, español. */
+    initial?: string | null;
+    /** Cambia cada vez que se pide abrir la ventana: se vuelve al idioma pedido, si se pidió uno. */
+    nav?: number;
+  }
+  let { about, initial = null, nav = 0 }: Props = $props();
+
+  const asLang = (value: string | null): CvLang => (value === 'en' ? 'en' : 'es');
 
   // Español por defecto; el selector cambia solo el documento, no el resto de la ventana (S-11).
-  let lang = $state<CvLang>('es');
+  let lang = $state<CvLang>(untrack(() => asLang(initial)));
+  let lastNav = untrack(() => nav);
+  $effect(() => {
+    if (nav === lastNav) return;
+    lastNav = nav;
+    if (initial) lang = asLang(initial);
+  });
   const doc = $derived(lang === 'en' ? about.en : about);
 
   // Los enlaces `#abrir-…` del texto abren una app del escritorio; el resto son enlaces normales.

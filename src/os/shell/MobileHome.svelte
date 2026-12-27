@@ -7,6 +7,7 @@
   import { MOBILE_DOCK, type AboutData, type Item, type NoteData, type ProjectData } from '../items';
   import AppIcon from './AppIcon.svelte';
   import MobileSheet from './MobileSheet.svelte';
+  import Welcome from './Welcome.svelte';
 
   interface Props {
     items: Item[];
@@ -65,10 +66,13 @@
     <span class="brand">{PERSONA.osName}</span>
   </div>
 
-  <div class="grid">
-    {#each items as item (item.id)}
-      {@render tile(item)}
-    {/each}
+  <div class="scroll" class:behind={folder}>
+    <Welcome {onopen} />
+    <div class="grid">
+      {#each items as item (item.id)}
+        {@render tile(item)}
+      {/each}
+    </div>
   </div>
 
   <nav class="dock" aria-label="Dock">
@@ -136,11 +140,30 @@
     font-weight: 500;
     opacity: 0.9;
   }
+  /* La tarjeta y los iconos se desplazan juntos si no caben; el dock queda siempre a la vista. */
+  .scroll {
+    flex: 1;
+    min-height: 0;
+    margin: 10px -16px;
+    padding: 0 16px;
+    overflow-y: auto;
+    transition: opacity 0.2s;
+  }
+  /* Con una carpeta abierta, sus nombres en blanco no se leerían sobre la tarjeta clara. */
+  .scroll.behind {
+    opacity: 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scroll {
+      transition: none;
+    }
+  }
   .grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 22px 8px;
-    margin-top: 26px;
+    margin-top: 18px;
+    padding-bottom: 4px;
   }
   .tile {
     min-width: 0;
@@ -167,7 +190,7 @@
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
   }
   .dock {
-    margin-top: auto;
+    flex: none;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 8px;
@@ -198,6 +221,11 @@
     font-size: calc(26px * var(--text-scale));
     font-weight: 700;
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+  }
+  /* En una carpeta hay sitio para dos líneas: los nombres de los proyectos se leen enteros. */
+  .panel .label {
+    white-space: normal;
+    line-height: 1.2;
   }
   .panel {
     display: grid;
