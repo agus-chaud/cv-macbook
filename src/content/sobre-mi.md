@@ -42,7 +42,7 @@ Los tenés con más detalle en la app [**Proyectos**](#abrir-proyectos) de este 
 
 ## Referencias
 
-- «Está muy actualizado tecnológicamente, y conecta con el impacto en el negocio.» Max Davidson, Lead Data Scientist en Chevron.
+- «Está muy actualizado tecnológicamente.» Max Davidson, Lead Data Scientist en Chevron.
 
 ## Datos
 

@@ -42,7 +42,7 @@ You can find them in more detail in the [**Proyectos**](#abrir-proyectos) app on
 
 ## References
 
-- «He is very up to date with technology, and connects it to business impact.» Max Davidson, Lead Data Scientist at Chevron.
+- «He is very up to date with technology.» Max Davidson, Lead Data Scientist at Chevron.
 
 ## Details
 
