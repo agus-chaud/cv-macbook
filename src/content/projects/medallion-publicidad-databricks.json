@@ -1,37 +1,36 @@
 {
-  "name": "Medallion architecture en Databricks, con datos de publicidad digital",
+  "name": "Publicidad en Databricks",
   "domain": "github.com/agus-chaud/utn-databricks",
-  "description": "Un pipeline Bronze → Silver → Gold en Databricks sobre datos sintéticos de publicidad digital, con tablas Gold que responden preguntas de negocio.",
-  "summary": "Pipeline Bronze → Silver → Gold sobre datos de AdTech, con COPY INTO, MERGE y 8 tablas Gold.",
+  "description": "Un pipeline diario que convierte impresiones publicitarias en respuestas de negocio y se detiene si los datos no pasan los controles.",
+  "summary": "¿Qué campañas gastan sin vender? Un pipeline diario que lo responde y frena los errores.",
   "details": [
-    "Pipeline Bronze → Silver → Gold sobre datos sintéticos de AdTech (6 entidades, ~160.000 impresiones en 32 días). Ingesta incremental con COPY INTO, limpieza idempotente con MERGE y 8 tablas Gold que responden preguntas de negocio (ROAS, CPA, embudo). Las tres capas están completas.",
-    "Los ids de eventos se reinician en cada archivo (150.000 ids distintos para 160.000 eventos): deduplicar por id habría borrado 10.000 eventos, así que se usa un event_key (hash xxhash64 de todos los campos).",
-    "Integridad en cascada impresiones → clics → conversiones y atribución por impresión más cercana en el tiempo, resuelta una sola vez en tablas puente.",
-    "El pipeline cierra de punta a punta: CTR 1,99% y CVR 8,04%, los valores con los que se diseñó el generador.",
-    "Hallazgo de negocio: el 95% de las campañas (1.903 de 2.000) no tiene conversiones y concentra el 92,5% del gasto."
+    "El problema: saber en qué campañas se va la plata sin que un dato roto llegue al reporte. La solución: un job de Databricks que corre todos los días, lleva los datos de crudos a métricas y se detiene si falla alguno de sus 12 controles de calidad.",
+    "El resultado: el 92 % del gasto estaba en campañas que no generaron ninguna venta, y por cada dólar invertido volvían 88 centavos. 8 tablas responden preguntas como qué canal rinde más o cuánto cuesta cada conversión, y alimentan un dashboard.",
+    "Los ids de los eventos se repetían con datos distintos: quitar duplicados por id habría borrado 10.000 eventos. Lo resolví con una clave calculada a partir de todos los campos. Volver a ejecutar cualquier paso no duplica datos.",
+    "Por dentro: arquitectura Bronze → Silver → Gold, ingesta incremental con COPY INTO, limpieza con MERGE y despliegue como código con Asset Bundles."
   ],
   "highlights": [
     {
-      "value": "1,99%",
-      "label": "CTR, el valor con el que se diseñó el generador"
+      "value": "165.000",
+      "label": "impresiones publicitarias procesadas"
     },
     {
-      "value": "8,04%",
-      "label": "CVR, el valor con el que se diseñó el generador"
+      "value": "12",
+      "label": "controles de calidad que detienen el pipeline"
     },
     {
-      "value": "95%",
-      "label": "de las campañas sin conversiones: 92,5% del gasto"
+      "value": "92 %",
+      "label": "del gasto en campañas sin ventas"
     }
   ],
   "stack": [
     "Databricks",
+    "Lakeflow Jobs",
     "Unity Catalog",
     "Delta Lake",
     "SQL",
     "PySpark",
-    "COPY INTO",
-    "Volumes"
+    "Asset Bundles"
   ],
   "repo": "agus-chaud/utn-databricks",
   "colors": {
@@ -43,7 +42,7 @@
   "roles": [
     "de"
   ],
-  "order": 5,
+  "order": 2,
   "github": {
     "languages": [
       {

@@ -1,0 +1,82 @@
+{
+  "name": "Pipeline de mercado",
+  "description": "Un pipeline que junta precios de Estados Unidos y Argentina, valida su calidad y alimenta un simulador de inversiones.",
+  "summary": "Precios de dos mercados, revisados y comparables, aunque una fuente falle.",
+  "details": [
+    "El problema: juntar precios de Estados Unidos y Argentina, con horarios y monedas distintos y fuentes que a veces fallan. La solución: un proceso programado que reintenta, usa una fuente de respaldo para Argentina, detecta valores raros y marca cada hueco que completa.",
+    "El resultado: 98 de las últimas 100 ejecuciones programadas terminaron bien, y hay más de 600 tests con una cobertura mínima del 85 % en cada cambio.",
+    "Los datos alimentan un simulador de inversiones que guarda cada decisión. No opera con dinero real. La ejecución diaria está pausada desde noviembre de 2026."
+  ],
+  "highlights": [
+    {
+      "value": "98/100",
+      "label": "ejecuciones programadas terminadas bien"
+    },
+    {
+      "value": "600+",
+      "label": "tests automatizados"
+    }
+  ],
+  "stack": [
+    "Python",
+    "APIs REST",
+    "SQLite",
+    "GitHub Actions",
+    "pytest",
+    "Next.js"
+  ],
+  "domain": "github.com/agus-chaud/Bot-de-Trading",
+  "repo": "agus-chaud/Bot-de-Trading",
+  "url": "https://github.com/agus-chaud/Bot-de-Trading",
+  "embeddable": false,
+  "colors": {
+    "from": "#2dd4bf",
+    "to": "#0f766e"
+  },
+  "roles": [
+    "de"
+  ],
+  "order": 3,
+  "github": {
+    "languages": [
+      {
+        "name": "Python",
+        "bytes": 1277903
+      },
+      {
+        "name": "Jupyter Notebook",
+        "bytes": 929632
+      },
+      {
+        "name": "TypeScript",
+        "bytes": 31642
+      },
+      {
+        "name": "CSS",
+        "bytes": 23852
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 14072
+      },
+      {
+        "name": "HTML",
+        "bytes": 3994
+      }
+    ],
+    "topics": [
+      "data-engineering",
+      "data-pipeline",
+      "data-quality",
+      "github-actions",
+      "market-data",
+      "nextjs",
+      "paper-trading",
+      "pytest",
+      "python",
+      "showcase",
+      "sqlite"
+    ],
+    "license": null
+  }
+}

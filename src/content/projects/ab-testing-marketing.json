@@ -1,12 +1,12 @@
 {
-  "name": "Test A/B de marketing",
+  "name": "Test A/B de anuncios",
   "domain": "github.com/agus-chaud/A-B-Testing-Marketing",
   "description": "Un test A/B que mide si los anuncios convierten más que los avisos de servicio público.",
-  "summary": "¿Los anuncios convierten más? Test A/B con z-test, lift y estacionalidad.",
+  "summary": "¿Los anuncios venden más? Un experimento con 588.000 usuarios que lo responde.",
   "details": [
-    "Compara la conversión de unos 588.000 usuarios expuestos a anuncios contra un grupo de control con avisos de servicio público. Antes del test revisa nulos, duplicados y que ningún usuario esté en los dos grupos.",
-    "Un z-test de dos proporciones (unilateral, α = 0,05) da un lift relativo del 43 %, por encima del efecto mínimo buscado del 10 %: la recomendación es usar anuncios.",
-    "Con chi-cuadrado mira también el día y la hora: el lunes convierte bastante más que el sábado, y de ahí sale cuándo conviene concentrar las campañas."
+    "El problema: saber si los anuncios aumentan las ventas o si esa gente iba a comprar igual. La solución: comparar la conversión de unos 588.000 usuarios, entre los que vieron anuncios y un grupo de control que vio avisos de servicio público.",
+    "El resultado: los anuncios convierten un 43 % más, por encima del mínimo buscado del 10 %, así que la recomendación es usarlos. El lunes convierte bastante más que el sábado, y de ahí sale cuándo concentrar las campañas.",
+    "Por dentro: z-test de dos proporciones (unilateral, α = 0,05) y chi-cuadrado para el día y la hora, después de revisar nulos, duplicados y que nadie esté en los dos grupos."
   ],
   "highlights": [
     {
@@ -34,7 +34,7 @@
   "roles": [
     "ds"
   ],
-  "order": 10,
+  "order": 9,
   "github": {
     "languages": [
       {

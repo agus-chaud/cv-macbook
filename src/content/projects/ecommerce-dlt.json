@@ -1,17 +1,17 @@
 {
-  "name": "Pipeline e-commerce con DLT",
+  "name": "Pipeline e-commerce",
   "domain": "github.com/agus-chaud/Ecommerce-Data-Pipeline-con-DLT",
-  "description": "Un pipeline declarativo en Databricks que ingiere ventas y cambios de clientes y los deja listos para analizar.",
-  "summary": "Medallion con Lakeflow (DLT): Auto Loader, reglas de calidad y CDC de clientes.",
+  "description": "Un pipeline en Databricks que ingiere ventas y cambios de clientes y aparta los datos con errores.",
+  "summary": "Ventas y clientes siempre al día, con los pedidos erróneos apartados y no perdidos.",
   "details": [
-    "Pipeline Bronze, Silver y Gold con Lakeflow Declarative Pipelines (DLT) en Databricks, todo dentro de Unity Catalog. Las órdenes y los cambios de clientes entran de forma incremental con Auto Loader; los productos, en batch.",
-    "Las reglas de calidad (expectations) descartan órdenes sin ID o con montos no positivos, y esas órdenes van a una tabla de cuarentena en vez de perderse.",
-    "Los cambios de clientes se aplican con apply_changes como SCD tipo 1, incluidas las bajas. La capa Gold entrega ventas diarias y una vista Customer 360."
+    "El problema: los pedidos con errores ensucian los reportes, y si se borran nadie se entera. La solución: reglas de calidad que mandan a una tabla de cuarentena los pedidos sin ID o con montos no positivos.",
+    "El resultado: una tabla de ventas diarias y una vista única de cada cliente (Customer 360), que se actualizan solo con lo nuevo.",
+    "Por dentro: Lakeflow Declarative Pipelines (DLT) en Unity Catalog, con Auto Loader para la ingesta incremental y apply_changes (SCD tipo 1) para los cambios y bajas de clientes."
   ],
   "highlights": [
     {
-      "value": "3",
-      "label": "capas: Bronze, Silver y Gold"
+      "value": "8",
+      "label": "tablas en tres capas: Bronze, Silver y Gold"
     }
   ],
   "stack": [
@@ -32,7 +32,7 @@
   "roles": [
     "de"
   ],
-  "order": 7,
+  "order": 4,
   "github": {
     "languages": [
       {

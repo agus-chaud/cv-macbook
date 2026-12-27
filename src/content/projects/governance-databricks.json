@@ -1,12 +1,12 @@
 {
-  "name": "Gobierno con Unity Catalog",
+  "name": "Gobierno de datos",
   "domain": "github.com/agus-chaud/Governance-en-Databricks",
   "description": "La estructura de Unity Catalog de una empresa ficticia: ambientes, permisos mínimos, datos sensibles y un partner externo.",
-  "summary": "Unity Catalog con tres ambientes, permisos mínimos, tags de PII y Delta Sharing.",
+  "summary": "Que cada equipo vea solo los datos que necesita, y los personales queden protegidos.",
   "details": [
-    "Configura Unity Catalog para una empresa ficticia con tres equipos (Sales, Marketing y HR) y tres catálogos (dev, staging y prod), cada uno con su estructura Medallion.",
-    "Cada grupo ve solo lo que necesita: los permisos se dan en los tres niveles (catálogo, schema y tabla) y las tablas de HR con datos personales llevan permisos explícitos y los tags pii y sensitivity.",
-    "Un partner externo recibe solo la tabla de métricas de ingresos por Delta Sharing, sin copiar datos ni abrir el metastore. Una celda final audita permisos, tags y el estado del share."
+    "El problema: en una empresa con varios equipos y un socio externo, no todos pueden ver todo. La solución: un esquema de permisos en Unity Catalog para una empresa ficticia con tres equipos (Sales, Marketing y HR) y tres ambientes (dev, staging y prod).",
+    "Cada grupo ve solo lo que necesita: los permisos se dan en los tres niveles (catálogo, schema y tabla), y las tablas de HR con datos personales llevan permisos explícitos y los tags pii y sensitivity.",
+    "El socio externo recibe solo la tabla de métricas de ingresos por Delta Sharing, sin copiar datos ni abrir el resto. Una celda final audita permisos, tags y el estado del share."
   ],
   "highlights": [
     {
@@ -30,10 +30,7 @@
   },
   "url": "https://github.com/agus-chaud/Governance-en-Databricks",
   "embeddable": false,
-  "roles": [
-    "de"
-  ],
-  "order": 9,
+  "order": 5,
   "github": {
     "languages": [
       {
