@@ -5,8 +5,8 @@
 **Requisitos:** S-14
 
 ## Qué se hizo
-- Tarjeta de bienvenida en el escritorio y en el inicio del móvil: quién es Agus, tres problemas que resuelve con su proyecto,
-  y botones al CV y al contacto. En inglés si el navegador no está en español. El proyecto principal, el CV y el contacto quedan
+- Tarjeta de bienvenida en el escritorio y en el inicio del móvil: quién es Agus, nueve problemas que resuelve con su proyecto
+  (lista que se desplaza) y botones al CV y al contacto. En inglés si el navegador no está en español. El proyecto principal, el CV y el contacto quedan
   a 2 clics contando el de entrar.
 - Rol «Data Engineer» en la pantalla de acceso, y Data Engineer primero en el título de la página.
 - Proyectos reescritos como problema y resultado, con nombres cortos y Data Engineering primero. Lakehouse NYC Taxi pasa del
@@ -14,7 +14,7 @@
 - Datos corregidos según los README: Databricks (165.000 impresiones, 12 controles, 92 % del gasto sin ventas, job diario),
   scoring de leads (nota al vendedor, AUC 0,91, 56/56) y scoring crediticio (sin el explicador con LLM, que no está publicado).
 - CV en español e inglés: dbt, Kafka y Flink SQL en el lakehouse, curso de UTN terminado, y sin la cita de Carlos Calabrese, que
-  sigue en el Libro de visitas. PDF regenerados.
+  sigue en el Libro de visitas. La cita de Max Davidson queda en «Está muy actualizado tecnológicamente». PDF regenerados.
 - En móvil, los nombres dentro de una carpeta se leen enteros.
 
 ## Qué se modificó

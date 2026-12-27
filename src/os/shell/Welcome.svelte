@@ -16,7 +16,7 @@
   <p class="pitch">{text.pitch}</p>
 
   <h3>{text.question}</h3>
-  <ul>
+  <ul data-testid="welcome-problems">
     {#each text.problems as p (p.project)}
       <li>
         <button class="problem" data-testid={`welcome-project-${p.project}`} onclick={() => onopen({ app: 'projects', arg: p.project })}>
@@ -53,16 +53,20 @@
     line-height: 1.4;
   }
   h3 {
-    margin: 16px 0 6px;
+    margin: 16px 0 2px;
     font-size: calc(13px * var(--text-scale));
     font-weight: 600;
     color: var(--muted);
   }
+  /* Se ven tres problemas y asoma el cuarto: así se entiende que la lista sigue, y los botones quedan siempre a la vista.
+     El relleno deja sitio al borde de foco, que el desplazamiento recortaría. */
   ul {
     display: grid;
     gap: 6px;
-    margin: 0;
-    padding: 0;
+    max-height: calc(262px * var(--text-scale));
+    margin: 0 -4px;
+    padding: 4px;
+    overflow-y: auto;
     list-style: none;
   }
   .problem {
@@ -102,7 +106,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
-    margin-top: 14px;
+    margin-top: 10px;
   }
   .button {
     min-height: 40px;

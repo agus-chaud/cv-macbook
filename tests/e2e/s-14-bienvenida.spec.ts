@@ -35,6 +35,17 @@ for (const { locale, lang, title } of [
       await expect(page.getByTestId('welcome-contact')).toBeInViewport({ ratio: 1 });
     });
 
+    test('la lista de problemas se desplaza hasta el último y los botones siguen a la vista', async ({ page }) => {
+      await enter(page);
+      const list = page.getByTestId('welcome-problems');
+      const last = page.getByTestId(`welcome-project-${WELCOME[lang].problems.at(-1)!.project}`);
+      await expect(last).not.toBeInViewport();
+      await list.hover();
+      await page.mouse.wheel(0, 2000);
+      await expect(last).toBeInViewport({ ratio: 1 });
+      await expect(page.getByTestId('welcome-cv')).toBeInViewport({ ratio: 1 });
+    });
+
     for (const { project } of WELCOME[lang].problems) {
       test(`${project} se abre en dos clics`, async ({ page }) => {
         const clicks = await countClicks(page);

@@ -10,9 +10,10 @@ describe('bienvenida (S-14)', () => {
     for (const l of ['en-US', 'pt-BR', 'est', '', undefined]) expect(welcomeLang(l), String(l)).toBe('en');
   });
 
-  test('los dos idiomas llevan los mismos tres proyectos, y todos existen', () => {
+  test('los dos idiomas llevan los mismos proyectos, sin repetir, y todos existen', () => {
     const ids = WELCOME.es.problems.map((p) => p.project);
-    expect(ids).toHaveLength(3);
+    expect(ids.length).toBeGreaterThan(3);
+    expect(new Set(ids).size).toBe(ids.length);
     expect(WELCOME.en.problems.map((p) => p.project)).toEqual(ids);
     for (const id of ids) expect(existsSync(join(process.cwd(), `src/content/projects/${id}.json`)), id).toBe(true);
   });

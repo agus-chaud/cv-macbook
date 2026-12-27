@@ -37,6 +37,36 @@ export const WELCOME: Record<CvLang, WelcomeText> = {
         problem: 'No saber a qué cliente llamar primero',
         result: 'Un modelo los ordena por probabilidad de compra y explica por qué.',
       },
+      {
+        project: 'ecommerce-dlt',
+        problem: 'Pedidos con errores que nadie ve',
+        result: 'Los erróneos se apartan para revisarlos y no ensucian las ventas.',
+      },
+      {
+        project: 'pipeline-mercado',
+        problem: 'Fuentes de datos que fallan',
+        result: 'Reintentos y una fuente de respaldo: 98 de 100 ejecuciones terminaron bien.',
+      },
+      {
+        project: 'governance-databricks',
+        problem: 'Datos sensibles a la vista de todos',
+        result: 'Cada equipo ve solo lo que necesita, y los datos personales quedan protegidos.',
+      },
+      {
+        project: 'marketing-mix-modelling',
+        problem: 'No saber en qué canal invertir',
+        result: '227 altas más por semana con el mismo presupuesto, en un caso simulado.',
+      },
+      {
+        project: 'ab-testing-marketing',
+        problem: 'No saber si los anuncios funcionan',
+        result: 'Un experimento con 588.000 usuarios: los anuncios convierten un 43 % más.',
+      },
+      {
+        project: 'scoring-crediticio',
+        problem: 'No saber cuánto riesgo tiene un préstamo',
+        result: 'Un motor estima cuánto se puede perder con cada uno.',
+      },
     ],
     cv: 'Ver mi CV',
     contact: 'Contactarme',
@@ -61,6 +91,36 @@ export const WELCOME: Record<CvLang, WelcomeText> = {
         project: 'lead-scoring',
         problem: 'Not knowing which customer to call first',
         result: 'A model ranks them by purchase probability and explains why.',
+      },
+      {
+        project: 'ecommerce-dlt',
+        problem: 'Faulty orders that nobody notices',
+        result: 'They are set aside for review and never distort sales figures.',
+      },
+      {
+        project: 'pipeline-mercado',
+        problem: 'Data sources that fail',
+        result: 'Retries and a backup source: 98 of 100 runs finished successfully.',
+      },
+      {
+        project: 'governance-databricks',
+        problem: 'Sensitive data that everyone can see',
+        result: 'Each team sees only what it needs, and personal data stays protected.',
+      },
+      {
+        project: 'marketing-mix-modelling',
+        problem: 'Not knowing which channel to invest in',
+        result: '227 more sign-ups per week on the same budget, in a simulated case.',
+      },
+      {
+        project: 'ab-testing-marketing',
+        problem: 'Not knowing whether ads work',
+        result: 'An experiment with 588,000 users: ads convert 43% more.',
+      },
+      {
+        project: 'scoring-crediticio',
+        problem: 'Not knowing how risky a loan is',
+        result: 'An engine estimates how much could be lost on each one.',
       },
     ],
     cv: 'View my résumé',

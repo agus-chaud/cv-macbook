@@ -6,7 +6,7 @@
 
 ## Qué se construye
 
-Al entrar, el visitante ve sobre el fondo una tarjeta que dice quién es Agus, qué tres problemas resuelve (cada uno
+Al entrar, el visitante ve sobre el fondo una tarjeta que dice quién es Agus, qué problemas resuelve (cada uno
 abre el proyecto que lo demuestra) y dos botones: el CV y el contacto. En escritorio está a la izquierda, detrás de las
 ventanas; en móvil, encima de los iconos. La pantalla de acceso añade su rol, «Data Engineer», bajo el nombre.
 
@@ -21,6 +21,8 @@ proyectos: el pipeline de datos del bot de trading y la demanda en retail.
 - **El objetivo son 2 clics** (el de entrar y uno más) hasta el proyecto principal, el CV y el contacto, en escritorio y móvil.
 - **No es una ventana:** no se cierra ni se guarda nada. Las ventanas se abren por delante.
 - **El idioma sale de `navigator.language`** y no hay selector: el CV ya tiene el suyo (S-11).
+- **Los problemas son nueve, en una lista que se desplaza** (pedido por Agus el 2026-12-27; eran tres). Se ven tres y asoma el
+  cuarto, y los botones de CV y contacto quedan siempre a la vista.
 - **El texto vive en `src/content/welcome.ts`**, en los dos idiomas y con los mismos proyectos; un test lo comprueba.
 - **Gobierno de datos sale del rol Data Engineering** (sigue en «Todos») porque entra el pipeline de mercado y S-13 admite
   4 proyectos por rol como máximo.
