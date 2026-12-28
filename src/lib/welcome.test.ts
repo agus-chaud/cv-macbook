@@ -11,15 +11,15 @@ describe('bienvenida (S-14)', () => {
   });
 
   test('los dos idiomas llevan los mismos proyectos, sin repetir, y todos existen', () => {
-    const ids = WELCOME.es.problems.map((p) => p.project);
+    const ids = WELCOME.es.items.map((p) => p.project);
     expect(ids.length).toBeGreaterThan(3);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(WELCOME.en.problems.map((p) => p.project)).toEqual(ids);
+    expect(WELCOME.en.items.map((p) => p.project)).toEqual(ids);
     for (const id of ids) expect(existsSync(join(process.cwd(), `src/content/projects/${id}.json`)), id).toBe(true);
   });
 
   test('el primero es el proyecto principal: el primero de la carpeta', () => {
-    const { project } = WELCOME.es.problems[0];
+    const { project } = WELCOME.es.items[0];
     expect(JSON.parse(readFileSync(join(process.cwd(), `src/content/projects/${project}.json`), 'utf8')).order).toBe(1);
   });
 });

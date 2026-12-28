@@ -1,0 +1,58 @@
+{
+  "name": "People analytics",
+  "description": "Un diagnóstico de Recursos Humanos sobre rotación, horas extra, seguridad y equidad salarial.",
+  "summary": "¿Qué le preocupa a RR. HH. y qué dicen los datos? No siempre coinciden.",
+  "details": [
+    "El problema: Recursos Humanos temía jubilaciones, desigualdad y exceso de horas extra, pero sus datos tenían campos vacíos y fuentes que no coincidían. La solución: limpiar los datos dejando registro de cada cambio y contrastar cada preocupación con evidencia estadística.",
+    "El resultado: el mayor problema no estaba en la lista. Era la rotación, con unas 55 renuncias por año, mientras que solo 4 personas estaban por jubilarse. La brecha salarial de género es casi nula al comparar puestos similares, y el turno noche tiene más incidentes.",
+    "Es un diagnóstico descriptivo: muestra dónde mirar, no prueba causas. El costo de la rotación se informa como un rango, con los supuestos a la vista."
+  ],
+  "highlights": [
+    {
+      "value": "694",
+      "label": "empleados analizados durante 17 meses"
+    },
+    {
+      "value": "16,7 %",
+      "label": "de rotación acumulada en el período"
+    }
+  ],
+  "stack": [
+    "Python",
+    "pandas",
+    "NumPy",
+    "Matplotlib",
+    "Jupyter"
+  ],
+  "domain": "github.com/agus-chaud/Discovery-incidentes-de-empleados",
+  "repo": "agus-chaud/Discovery-incidentes-de-empleados",
+  "url": "https://github.com/agus-chaud/Discovery-incidentes-de-empleados",
+  "embeddable": false,
+  "colors": {
+    "from": "#2dd4bf",
+    "to": "#0f766e"
+  },
+  "order": 11,
+  "github": {
+    "languages": [
+      {
+        "name": "Jupyter Notebook",
+        "bytes": 2128525
+      },
+      {
+        "name": "Python",
+        "bytes": 146904
+      }
+    ],
+    "topics": [
+      "data-analysis",
+      "data-lineage",
+      "data-quality",
+      "hr-analytics",
+      "pandas",
+      "parquet",
+      "python"
+    ],
+    "license": null
+  }
+}

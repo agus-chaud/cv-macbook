@@ -233,8 +233,8 @@ desde LinkedIn en el teléfono.
   estar en los dos), en su orden; y cuando elige «Todos», vuelve a ver todos los de la carpeta. Al volver del detalle de
   un proyecto se mantiene el rol elegido. Los detalles están en `docs/features/proyectos-por-rol.md`.
   *Negativo:* dado un proyecto sin rol asignado, entonces solo aparece en «Todos»; y nunca se enseña un rol vacío.
-- **[S-14] Bienvenida para reclutadores** — Dado un visitante, cuando entra, entonces ve una tarjeta con quién es Agus, los
-  problemas que resuelve (una lista que se desplaza; cada uno abre su proyecto) y botones al CV y al contacto; y cada destino queda a 2 clics o menos,
+- **[S-14] Bienvenida para reclutadores** — Dado un visitante, cuando entra, entonces ve una tarjeta con quién es Agus, lo
+  que puede hacer por una empresa (una lista que se desplaza; cada punto abre su proyecto) y botones al CV y al contacto; y cada destino queda a 2 clics o menos,
   contando el de entrar, en escritorio y móvil. La pantalla de acceso muestra su rol bajo el nombre. Los detalles están en
   `docs/features/bienvenida-reclutador.md`.
   *Negativo:* dado un navegador que no está en español, entonces la tarjeta sale en inglés, su botón abre el CV en inglés

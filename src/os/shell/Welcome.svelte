@@ -15,12 +15,12 @@
   <h2 id="welcome-title" data-testid="welcome-title">{text.greeting}</h2>
   <p class="pitch">{text.pitch}</p>
 
-  <h3>{text.question}</h3>
-  <ul data-testid="welcome-problems">
-    {#each text.problems as p (p.project)}
+  <h3>{text.heading}</h3>
+  <ul data-testid="welcome-list">
+    {#each text.items as item (item.project)}
       <li>
-        <button class="problem" data-testid={`welcome-project-${p.project}`} onclick={() => onopen({ app: 'projects', arg: p.project })}>
-          <span class="words"><strong>{p.problem}</strong><span class="result">{p.result}</span></span>
+        <button class="item" data-testid={`welcome-project-${item.project}`} onclick={() => onopen({ app: 'projects', arg: item.project })}>
+          <span class="words"><strong>{item.title}</strong><span class="result">{item.result}</span></span>
           <span class="go" aria-hidden="true">{@html UI_SVG.forward}</span>
         </button>
       </li>
@@ -58,18 +58,24 @@
     font-weight: 600;
     color: var(--muted);
   }
-  /* Se ven tres problemas y asoma el cuarto: así se entiende que la lista sigue, y los botones quedan siempre a la vista.
+  /* Se ven tres puntos y asoma el cuarto: así se entiende que la lista sigue, y los botones quedan siempre a la vista.
      El relleno deja sitio al borde de foco, que el desplazamiento recortaría. */
   ul {
     display: grid;
     gap: 6px;
-    max-height: calc(262px * var(--text-scale));
+    max-height: calc(238px * var(--text-scale));
     margin: 0 -4px;
     padding: 4px;
     overflow-y: auto;
     list-style: none;
   }
-  .problem {
+  /* En pantallas estrechas las frases ocupan dos líneas. */
+  @media (max-width: 767px) {
+    ul {
+      max-height: calc(262px * var(--text-scale));
+    }
+  }
+  .item {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -81,7 +87,7 @@
     background: var(--surface);
     box-shadow: inset 0 0 0 1px var(--line);
   }
-  .problem:hover {
+  .item:hover {
     box-shadow: inset 0 0 0 1px var(--accent);
   }
   .words {

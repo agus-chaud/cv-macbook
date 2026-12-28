@@ -395,8 +395,8 @@ apariencia usan colores fijos para enseñar cada tema sea cual sea el actual.
 
 ### Bienvenida (`Welcome`)
 Tarjeta fija sobre el fondo (`--win-bg`, radio 18, `--shadow-idle`), sin barra de título ni botón de cerrar: no es una ventana y las
-ventanas se abren por delante. Título, una frase, los problemas (botones `--surface` con flecha, borde de acento al pasar;
-la lista se desplaza dentro de 262 px, con tres a la vista y el cuarto asomando) y dos botones: CV (`--accent-solid`) y contacto. En escritorio, a la izquierda y centrada en alto, hasta 460 px; en móvil, encima de los
+ventanas se abren por delante. Título, una frase, los puntos de la lista (botones `--surface` con flecha, borde de acento al pasar;
+la lista se desplaza dentro de 238 px (262 en móvil), con tres a la vista y el cuarto asomando) y dos botones: CV (`--accent-solid`) y contacto. En escritorio, a la izquierda y centrada en alto, hasta 460 px; en móvil, encima de los
 iconos y a todo el ancho. En la pantalla de acceso, el rol va bajo el nombre a 15 px.
 
 ### Modo móvil (`MobileHome`, `MobileSheet`, `MobileFolder`)
