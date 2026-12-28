@@ -1,16 +1,21 @@
 {
-  "name": "Triage de leads",
+  "name": "Scoring de leads",
   "domain": "github.com/agus-chaud/Lead_Scoring",
-  "description": "Un modelo que ordena los leads comerciales por probabilidad de conversión y un agente que los contacta.",
-  "summary": "Scoring de leads con un agente LangGraph que los contacta.",
+  "description": "Un modelo que ordena los leads por probabilidad de compra y un agente que le dice al vendedor qué hacer con cada uno.",
+  "summary": "¿A quién llamar primero? Un puntaje por lead y una nota para el vendedor.",
   "details": [
-    "Modelo de regresión logística para que marketing y ventas prioricen mejor dónde invertir presupuesto y tiempo. Trabajo punta a punta, pensado para que lo entiendan usuarios no técnicos.",
-    "Está expuesto a través de un MCP para que pueda usarse desde sistemas externos, y suma un agente LangGraph que automatiza el contacto a los leads, con guardrails, evals y 79 tests."
+    "El problema: sin un criterio objetivo, el equipo comercial pierde tiempo en contactos que no van a comprar. La solución: un modelo que ordena los leads por probabilidad de compra y explica cuánto aportó cada variable.",
+    "El resultado: un AUC de 0,91 en 2.722 leads que el modelo nunca había visto. Un agente convierte cada puntaje en una acción (llamar hoy, sumar al seguimiento o no priorizar) con una nota que explica por qué, y pasó los 56 casos de su evaluación.",
+    "Por dentro: regresión logística con splines, servida con FastAPI y MCP, y un agente en LangGraph."
   ],
   "highlights": [
     {
-      "value": "79",
-      "label": "tests automatizados"
+      "value": "0,91",
+      "label": "de AUC en leads nunca vistos"
+    },
+    {
+      "value": "56/56",
+      "label": "casos aprobados en la evaluación del agente"
     }
   ],
   "stack": [
@@ -37,7 +42,7 @@
   "roles": [
     "ds"
   ],
-  "order": 1,
+  "order": 7,
   "github": {
     "languages": [
       {

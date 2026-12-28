@@ -2,11 +2,12 @@
   "name": "Lakehouse NYC Taxi",
   "domain": "github.com/agus-chaud/student-lakehouse",
   "description": "Un lakehouse que procesa todos los viajes en taxi de Nueva York de 2024 y los deja en tablas listas para consultar.",
-  "summary": "Pipeline Bronze → Silver → Gold orquestado con Airflow, con dbt encima y una parte de streaming con Kafka y Flink.",
+  "summary": "Todos los viajes en taxi de Nueva York de 2024, listos para consultar y sin duplicados.",
   "details": [
-    "Procesa los 35,6 M de viajes de 2024 en 12 ejecuciones mensuales de Airflow. Cada carga reemplaza su mes completo, así que volver a correrla no duplica datos.",
-    "Un DAG de Airflow en tres tareas (Bronze, Silver y Gold) con reintentos. Cada capa guarda su resultado en S3 y la siguiente lo lee de ahí, así que una capa se puede volver a ejecutar sin repetir las anteriores.",
-    "Lee el Parquet por grupos de filas para acotar la memoria, y compara la misma transformación en pandas y en Polars: Polars tarda cerca de un 25 % menos en Silver y usa unos 800 MB de pico en vez de 1.150 MB."
+    "El problema: 35,6 M de viajes repartidos en archivos mensuales, que tienen que llegar completos y sin duplicarse aunque una carga se repita. La solución: 12 ejecuciones mensuales de Airflow, en las que cada carga reemplaza su mes completo.",
+    "Un DAG de Airflow en tres tareas (Bronze, Silver y Gold) con reintentos. Cada capa guarda su resultado en MinIO, un almacenamiento compatible con S3, y la siguiente lo lee de ahí, así que una capa se puede volver a ejecutar sin repetir las anteriores.",
+    "Encima, dbt valida los datos con 21 tests y encontró 414 viajes con fechas fuera del período. Una parte de streaming procesa una semana de viajes con Kafka y Flink SQL, en ventanas de 30 segundos.",
+    "Pasar la limpieza de pandas a Polars bajó cerca de un 25 % el tiempo y un 30 % la memoria."
   ],
   "highlights": [
     {
@@ -45,7 +46,7 @@
   "roles": [
     "de"
   ],
-  "order": 8,
+  "order": 1,
   "github": {
     "languages": [
       {

@@ -68,7 +68,7 @@ src/
 │   └── api/              → contact.ts (formulario de correo) y guestbook.ts + guestbook/confirm.ts (Libro de visitas): el único código de servidor
 ├── os/                   → Isla del sistema operativo (Svelte)
 │   ├── menus.ts          → Menús de la barra de menú (función pura: qué hay y qué está desactivado)
-│   ├── shell/            → Pantalla de acceso, barra de menú, dock, escritorio, modo móvil
+│   ├── shell/            → Pantalla de acceso, bienvenida (S-14), barra de menú, dock, escritorio, modo móvil
 │   ├── windows/          → Gestor de ventanas: mover, redimensionar, foco, ampliar
 │   ├── apps/             → Navegador, Proyectos, Correo, Mi CV (about), Notas, Stack, Terminal, Memory, Damas, Ajustes
 │   ├── terminal/         → Comandos de la Terminal como funciones puras (`commands.ts`) y los minijuegos (`games/`, bajo demanda)

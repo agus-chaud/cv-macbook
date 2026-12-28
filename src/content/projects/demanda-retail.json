@@ -1,0 +1,59 @@
+{
+  "name": "Demanda en retail",
+  "description": "Un análisis de ventas diarias que detecta qué datos no sirven para pronosticar antes de entrenar un modelo.",
+  "summary": "¿Cero ventas o un dato que engaña? Revisar los datos antes de pronosticar.",
+  "details": [
+    "El problema: un pronóstico de ventas falla si aprende de ceros que no son falta de demanda. La solución: revisar una por una las 20 series de 10 productos en 2 tiendas. Aparecieron rachas de hasta 361 días sin ventas con el precio cargado.",
+    "El resultado: 8 series sin alertas para empezar a modelar y 6 con tres o cuatro alertas para tratar aparte. Los sábados se vende un 17 % más que el promedio y los domingos, un 23 %.",
+    "El primer modelo (SARIMAX) mejoró a la referencia simple en las pruebas históricas, pero no en el último mes de validación, así que no lo doy por mejor: queda como próximo paso."
+  ],
+  "highlights": [
+    {
+      "value": "21.900",
+      "label": "filas de ventas diarias revisadas"
+    },
+    {
+      "value": "361 días",
+      "label": "sin ventas que no son demanda normal"
+    }
+  ],
+  "stack": [
+    "Python",
+    "pandas",
+    "SQL",
+    "SQLite",
+    "statsmodels",
+    "Jupyter"
+  ],
+  "domain": "github.com/agus-chaud/forecasting-retail",
+  "repo": "agus-chaud/forecasting-retail",
+  "url": "https://github.com/agus-chaud/forecasting-retail",
+  "embeddable": false,
+  "colors": {
+    "from": "#fbbf24",
+    "to": "#b45309"
+  },
+  "order": 10,
+  "github": {
+    "languages": [
+      {
+        "name": "Jupyter Notebook",
+        "bytes": 4332178
+      },
+      {
+        "name": "Python",
+        "bytes": 17563
+      }
+    ],
+    "topics": [
+      "data-quality",
+      "forecasting",
+      "python",
+      "retail",
+      "sarimax",
+      "sql",
+      "time-series"
+    ],
+    "license": null
+  }
+}

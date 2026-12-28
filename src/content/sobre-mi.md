@@ -15,17 +15,17 @@ Construyo los pipelines que llevan datos confiables al lugar correcto y a tiempo
 
 ## Proyectos
 
-- **Motor de scoring crediticio.** Estima la pérdida esperada de cada préstamo combinando un clasificador de default con dos regresiones (exposición y severidad). Tiene API REST, dashboard y deploy online, y usa un LLM para explicar cada predicción con guardrails que bloquean métricas inventadas.
-- **Marketing Mix Model bayesiano.** ¿Cuántas altas trae cada canal de marketing y dónde conviene invertir plata? Eso responde un Marketing Mix Modelling bayesiano, contrastado con un lift test y cerrado con una optimización de presupuesto. Los datos se preparan en SQL con DuckDB y dbt, con tests de calidad.
-- **Student Lakehouse** ([github.com/agus-chaud/student-lakehouse](https://github.com/agus-chaud/student-lakehouse)). Un lakehouse orquestado con Airflow que procesa todo 2024 de taxis de Nueva York (~35,6 M de viajes) mes a mes, con cargas idempotentes. Lo migré de pandas a Polars y medí el resultado: 25 % más rápido y 30 % menos memoria. Python · SQL · Airflow · Polars · PostgreSQL · Docker · Machine Learning.
-- **Medallion architecture en Databricks, con datos de publicidad digital.** Pipeline Bronze → Silver → Gold sobre ~160.000 impresiones sintéticas de AdTech: ingesta incremental con COPY INTO, limpieza idempotente con MERGE y 8 tablas Gold que responden preguntas de negocio (ROAS, CPA, embudo). El 95% de las campañas no tiene conversiones y concentra el 92,5% del gasto.
-- **Scoring de leads comerciales.** Modelo de regresión logística para que marketing y ventas prioricen presupuesto y tiempo, expuesto por MCP y con un agente LangGraph que contacta a los leads. Tiene guardrails, evals y 79 tests.
+- **Lakehouse NYC Taxi** ([github.com/agus-chaud/student-lakehouse](https://github.com/agus-chaud/student-lakehouse)). 35,6 M de viajes de 2024 procesados mes a mes con Airflow: si una carga se repite, no duplica datos. dbt los valida con 21 tests, y una semana de viajes pasa por Kafka y Flink SQL. Migré la limpieza de pandas a Polars: 25 % menos de tiempo y 30 % menos de memoria. Python · SQL · Airflow · dbt · Polars · PostgreSQL · DuckDB · MinIO (compatible con S3) · Kafka · Flink SQL · Docker.
+- **Publicidad digital en Databricks.** Un pipeline diario que lleva 165.000 impresiones de datos crudos a 8 tablas que responden preguntas de negocio, y se detiene si falla alguno de sus 12 controles de calidad. Mostró que el 92 % del gasto estaba en campañas sin ventas. Databricks · PySpark · SQL · Delta Lake · Lakeflow Jobs.
+- **Marketing Mix Model bayesiano.** ¿Cuántas altas trae cada canal de marketing y dónde conviene invertir plata? Lo responde un modelo bayesiano, contrastado con un experimento y cerrado con una optimización de presupuesto. Los datos se preparan en SQL con DuckDB y dbt, con 31 tests de calidad.
+- **Scoring de leads comerciales.** Un modelo que ordena los leads por probabilidad de compra (AUC de 0,91 en 2.722 leads nunca vistos) y un agente en LangGraph que le deja al vendedor una nota con la acción sugerida. Pasó los 56 casos de su evaluación.
+- **Motor de scoring crediticio.** Estima la pérdida esperada de cada préstamo combinando un clasificador de default con dos regresiones (exposición y severidad). Tiene API REST, dashboard y deploy online.
 
 Los tenés con más detalle en la app [**Proyectos**](#abrir-proyectos) de este escritorio.
 
 ## Habilidades
 
-- **Data Engineering:** SQL, Airflow, dbt, PySpark, Databricks (Delta Lake, Medallion, COPY INTO, MERGE), Polars, cargas idempotentes e incrementales.
+- **Data Engineering:** SQL, Airflow, dbt, PySpark, Databricks (Delta Lake, Medallion, Lakeflow Jobs), Kafka, Flink SQL, Polars, cargas idempotentes e incrementales.
 - **Bases de datos y almacenamiento:** PostgreSQL, DuckDB, Delta Lake, arquitectura lakehouse.
 - **Machine Learning y estadística:** clasificación, regresión, scoring, calibración, inferencia, A/B testing, modelado bayesiano (PyMC).
 - **Python:** pandas, Polars, NumPy, scikit-learn, pytest.
@@ -36,14 +36,13 @@ Los tenés con más detalle en la app [**Proyectos**](#abrir-proyectos) de este 
 ## Formación
 
 - **Licenciatura en Analítica (Data Science)**, ITBA · 2021 – 2026.
-- **Data Engineering con Databricks**, UTN.BA · en curso.
+- **Data Engineering con Databricks**, UTN.BA · diciembre 2026.
 - **AWS AI Practitioner**, AWS Academy · septiembre 2026.
 - **Oratoria y comunicación**, Franco Pisso · junio 2026.
 
 ## Referencias
 
-- «Está muy actualizado tecnológicamente, y conecta con el impacto en el negocio.» Max Davidson, Lead Data Scientist en Chevron.
-- «Destaco su autonomía: descubrió una ineficiencia, planteó y ejecutó la solución.» Carlos Calabrese, Gerente de Operaciones en IQ4B.
+- «Está muy actualizado tecnológicamente.» Max Davidson, Lead Data Scientist en Chevron.
 
 ## Datos
 

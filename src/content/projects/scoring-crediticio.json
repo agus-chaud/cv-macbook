@@ -1,11 +1,12 @@
 {
   "name": "Scoring crediticio",
   "domain": "aa-scoring-crediticio.onrender.com",
-  "description": "Un motor que estima la pérdida esperada de cada préstamo y explica la predicción en lenguaje simple.",
-  "summary": "Pérdida esperada de cada préstamo, explicada por un LLM.",
+  "description": "Un motor que estima la pérdida esperada de cada préstamo, con un dashboard para probarlo.",
+  "summary": "¿Cuánto se puede perder con cada préstamo? Una estimación con dashboard en vivo.",
   "details": [
-    "Integra un modelo de clasificación (probabilidad de default) con dos de regresión (exposición y severidad) para estimar la pérdida esperada de cada préstamo. Tiene API REST con FastAPI, dashboard en Streamlit y deploy online en Render.",
-    "Un LLM (API de Anthropic) explica a usuarios no técnicos cómo se llega a la predicción, con guardrails que bloquean métricas inventadas, evals de regresión y un fallback que registra la causa del fallo."
+    "El problema: el riesgo de un préstamo no es solo si se paga, sino cuánto se debe y cuánto se pierde si no se paga. La solución: tres modelos que estiman la probabilidad de incumplimiento, la exposición y la severidad, y se combinan en la pérdida esperada.",
+    "El resultado se prueba en un dashboard online: se cargan los datos de un préstamo y muestra la pérdida esperada, la banda de riesgo y escenarios alternativos. Si está dormido, puede tardar cerca de un minuto en abrir.",
+    "Por dentro: scikit-learn, una API REST con FastAPI y un dashboard en Streamlit, desplegados en Render."
   ],
   "highlights": [
     {
@@ -13,8 +14,8 @@
       "label": "modelos combinados: PD, EAD y LGD"
     },
     {
-      "value": "5/5",
-      "label": "evals de regresión del explicador"
+      "value": "59.833",
+      "label": "préstamos en la validación externa"
     }
   ],
   "stack": [
@@ -24,7 +25,6 @@
     "Streamlit",
     "Plotly",
     "Render",
-    "Anthropic API",
     "Claude Code"
   ],
   "repo": "agus-chaud/scoring-crediticio",
@@ -37,7 +37,7 @@
   "roles": [
     "ds"
   ],
-  "order": 2,
+  "order": 8,
   "github": {
     "languages": [
       {

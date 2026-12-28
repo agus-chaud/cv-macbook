@@ -86,6 +86,7 @@
       {/if}
     </div>
     <h1 class="name" data-testid="lock-name">{PERSONA.name}</h1>
+    <p class="role" data-testid="lock-role">{PERSONA.role}</p>
     <button bind:this={button} class="password" data-testid="lock-enter" aria-label={`Entrar como ${PERSONA.name}`} onclick={enter}>
       <span class="dots" data-testid="lock-dots" aria-hidden="true">
         {#each Array(8) as _, i (i)}<i></i>{/each}
@@ -169,6 +170,12 @@
     margin: 0;
     font-size: calc(19px * var(--text-scale));
     font-weight: 600;
+  }
+  .role {
+    margin: -8px 0 0;
+    font-size: calc(15px * var(--text-scale));
+    font-weight: 500;
+    opacity: 0.92;
   }
   .password {
     width: 210px;

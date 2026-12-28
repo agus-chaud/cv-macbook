@@ -1,8 +1,8 @@
 {
-  "name": "RAG del libro de agentes",
+  "name": "Preguntas a un libro",
   "domain": "github.com/agus-chaud/RAG-libro-agentes",
   "description": "Permite hacerle preguntas al libro «30 Agents Every AI Engineer Must Build» y responde citando la página para poder verificarlo.",
-  "summary": "RAG con embeddings de sentence-transformers, índice FAISS, FastAPI y Next.js.",
+  "summary": "Respuestas sobre un libro técnico, con la página citada para verificarlas.",
   "details": [
     "Backend en Python con LangChain y FastAPI: índice FAISS con embeddings locales, retrieval de 4 fragmentos y respuesta en streaming (SSE) que primero manda las páginas fuente y después los tokens. El frontend es un chat en Next.js.",
     "Enfoque eval-first: 10 preguntas con criterios PASS/FAIL y tests automatizados. Los LLM van en cadena (Groq, OpenRouter y un modo offline con un LLM simulado). Línea base actual: 7 de 10 con llama-3.1-8b-instant."
@@ -36,7 +36,7 @@
   },
   "url": "https://github.com/agus-chaud/RAG-libro-agentes",
   "embeddable": false,
-  "order": 4,
+  "order": 12,
   "github": {
     "languages": [
       {

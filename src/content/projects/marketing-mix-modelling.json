@@ -2,19 +2,20 @@
   "name": "Marketing Mix Model",
   "domain": "github.com/agus-chaud/marketing-mix-modelling",
   "description": "¿Cuántas altas trae cada canal de marketing y dónde conviene invertir plata? Un MMM bayesiano contrastado con un lift test y cerrado con una optimización de presupuesto.",
-  "summary": "MMM bayesiano con lift test y optimización de presupuesto, con datos en DuckDB y dbt.",
+  "summary": "¿En qué canal conviene invertir? Más altas con el mismo presupuesto.",
   "details": [
-    "Marketing Mix Model con PyMC-Marketing sobre 104 semanas de un neobanco alemán simulado, con los datos preparados en DuckDB y dbt (31 tests). Como el dataset trae su generador, cada estimación se pre-registró antes de abrir la verdad.",
-    "El modelo base quedó más cerca de la verdad que el calibrado (error medio por canal 45% contra 59%): el experimento go-dark sobrestimó a Google Brand 3,6 veces. Reasignar el mismo presupuesto suma 227 altas por semana; el modelo prometía 646."
+    "El problema: saber cuántas altas trae cada canal de marketing y dónde conviene poner la plata. El resultado: reasignar el mismo presupuesto suma 227 altas por semana en un neobanco simulado de 8 canales y 104 semanas.",
+    "Como los datos son simulados, se conoce la respuesta correcta y se puede medir el error. El modelo base quedó más cerca de la verdad que el calibrado con un experimento (error medio por canal 45 % contra 59 %): ese experimento sobrestimó a Google Brand 3,6 veces.",
+    "Por dentro: modelo bayesiano con PyMC-Marketing y datos preparados en DuckDB y dbt, con 31 tests. Cada estimación se registró antes de ver la verdad."
   ],
   "highlights": [
     {
-      "value": "45 %",
-      "label": "error medio por canal del modelo base"
+      "value": "+227",
+      "label": "altas por semana con el mismo presupuesto"
     },
     {
-      "value": "+227",
-      "label": "altas por semana reasignando el presupuesto"
+      "value": "8",
+      "label": "canales de marketing comparados"
     },
     {
       "value": "31",
@@ -39,7 +40,7 @@
   "roles": [
     "ds"
   ],
-  "order": 3,
+  "order": 6,
   "github": {
     "languages": [
       {

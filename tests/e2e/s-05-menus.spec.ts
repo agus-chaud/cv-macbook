@@ -67,7 +67,7 @@ test.describe('S-05 Menús de la barra de menú', () => {
 
   test('un clic fuera cierra el menú sin ejecutar nada', async ({ page }) => {
     await trigger(page, 'archivo').click();
-    await page.mouse.click(400, 500);
+    await page.mouse.click(700, 500); // fondo vacío: a la derecha de la bienvenida (S-14)
     await expect(menu(page, 'archivo')).toHaveCount(0);
     await expect(page.getByRole('dialog')).toHaveCount(0);
   });

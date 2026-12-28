@@ -233,6 +233,12 @@ desde LinkedIn en el teléfono.
   estar en los dos), en su orden; y cuando elige «Todos», vuelve a ver todos los de la carpeta. Al volver del detalle de
   un proyecto se mantiene el rol elegido. Los detalles están en `docs/features/proyectos-por-rol.md`.
   *Negativo:* dado un proyecto sin rol asignado, entonces solo aparece en «Todos»; y nunca se enseña un rol vacío.
+- **[S-14] Bienvenida para reclutadores** — Dado un visitante, cuando entra, entonces ve una tarjeta con quién es Agus, lo
+  que puede hacer por una empresa (una lista que se desplaza; cada punto abre su proyecto) y botones al CV y al contacto; y cada destino queda a 2 clics o menos,
+  contando el de entrar, en escritorio y móvil. La pantalla de acceso muestra su rol bajo el nombre. Los detalles están en
+  `docs/features/bienvenida-reclutador.md`.
+  *Negativo:* dado un navegador que no está en español, entonces la tarjeta sale en inglés, su botón abre el CV en inglés
+  y avisa de que el detalle de los proyectos está en español.
 
 ### COULD
 - **[C-01] Repositorios de GitHub** — Dado un visitante, cuando abre GitHub en el escritorio, entonces ve
@@ -269,7 +275,7 @@ desde LinkedIn en el teléfono.
 - Edición de contenido desde la propia interfaz. El contenido se cambia en el repositorio.
 - Base de datos o almacenamiento de archivos subidos por el visitante.
 - Guardar los mensajes de contacto en el servidor: solo se reenvían por correo.
-- Idiomas distintos del español.
+- Idiomas distintos del español, salvo el CV (S-11) y la tarjeta de bienvenida (S-14), que también están en inglés.
 - Proxy para incrustar sitios que prohíben aparecer en un iframe.
 - Contenido enviado por los visitantes que se publique sin que Agus lo apruebe. *(El Libro de visitas, con
   aprobación manual, entró como S-09 el 2026-10-11.)*
@@ -317,7 +323,7 @@ sobre el escritorio.
   (ventanas flotantes frente a pantalla completa).
 - **SEO.** Las notas tienen URL propia, título, descripción, etiquetas Open Graph y aparecen en el
   sitemap. La home tiene metadatos propios y describe a Agus en texto, no solo en imagen.
-- **Idioma.** Solo español.
+- **Idioma.** Español; el CV y la tarjeta de bienvenida, también en inglés.
 - **Seguridad.** No hay autenticación, así que no hay nada que proteger tras ella. El formulario de
   contacto valida en servidor, usa verificación anti-bots y límite de frecuencia. La dirección de
   destino y las claves viven en variables de entorno del servidor, nunca en el repositorio ni en
@@ -339,6 +345,6 @@ sobre el escritorio.
 - Base de datos y subida de archivos: el contenido es estático y los fondos son archivos del repo.
 - Almacenar los mensajes de contacto: basta con que lleguen por correo. Las reseñas del Libro de visitas
   tampoco se guardan en el servidor: las aprobadas son archivos del repositorio.
-- Inglés u otros idiomas por ahora.
+- Inglés u otros idiomas por ahora, salvo el CV y la tarjeta de bienvenida.
 - Alojar audio propio en el reproductor de música (copyright): solo se incrusta un servicio externo.
 - Proxy para saltarse las restricciones de iframe de otras webs.
