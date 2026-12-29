@@ -29,7 +29,8 @@ Entran cuatro proyectos nuevos a la carpeta, y tres de los actuales reciben su r
 
 RAG del libro de agentes y Agus OS siguen en la carpeta, sin rol: solo salen en «Todos». *(Cambio del 2026-11-14, pedido
 por Agus: ETL en Databricks entra en Data Engineering y Marketing Mix Model sale de ese rol, para no pasar de 4. Cambio del 2026-11-21, pedido por Agus: el
-proyecto de publicidad digital en Databricks reemplaza a ETL en Databricks, que sale del portfolio.)*
+proyecto de publicidad digital en Databricks reemplaza a ETL en Databricks, que sale del portfolio. Cambio del
+2026-12-27: «Pipeline de mercado» (`agus-chaud/Bot-de-Trading`) entra en Data Engineering en lugar de Gobierno de datos, que solo sale en «Todos».)*
 
 ## Decisiones tomadas
 

@@ -20,7 +20,7 @@
     {#each text.items as item (item.project)}
       <li>
         <button class="item" data-testid={`welcome-project-${item.project}`} onclick={() => onopen({ app: 'projects', arg: item.project })}>
-          <span class="words"><strong>{item.title}</strong><span class="result">{item.result}</span></span>
+          <strong>{item.title}</strong>
           <span class="go" aria-hidden="true">{@html UI_SVG.forward}</span>
         </button>
       </li>
@@ -58,21 +58,21 @@
     font-weight: 600;
     color: var(--muted);
   }
-  /* Se ven tres puntos y asoma el cuarto: así se entiende que la lista sigue, y los botones quedan siempre a la vista.
+  /* Se ven cinco puntos y asoma el sexto: así se entiende que la lista sigue, y los botones quedan siempre a la vista.
      El relleno deja sitio al borde de foco, que el desplazamiento recortaría. */
   ul {
     display: grid;
     gap: 6px;
-    max-height: calc(238px * var(--text-scale));
+    max-height: calc(256px * var(--text-scale));
     margin: 0 -4px;
     padding: 4px;
     overflow-y: auto;
     list-style: none;
   }
-  /* En pantallas estrechas las frases ocupan dos líneas. */
+  /* En pantallas estrechas algún título ocupa dos líneas. */
   @media (max-width: 767px) {
     ul {
-      max-height: calc(262px * var(--text-scale));
+      max-height: calc(260px * var(--text-scale));
     }
   }
   .item {
@@ -80,7 +80,7 @@
     align-items: center;
     gap: 10px;
     width: 100%;
-    padding: 9px 12px;
+    padding: 11px 12px;
     border-radius: 10px;
     text-align: left;
     cursor: pointer;
@@ -90,15 +90,9 @@
   .item:hover {
     box-shadow: inset 0 0 0 1px var(--accent);
   }
-  .words {
+  .item strong {
     flex: 1;
-    display: grid;
-    gap: 2px;
     line-height: 1.3;
-  }
-  .result {
-    font-size: calc(13px * var(--text-scale));
-    color: var(--muted);
   }
   .go {
     flex: none;

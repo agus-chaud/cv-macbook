@@ -16,7 +16,7 @@ export const PERSONA = {
   /** Tu línea: título de la página y vista previa al compartir. */
   tagline: 'Data Engineer · Data Scientist',
   /** El rol que se lee bajo el nombre en la pantalla de acceso (S-14). */
-  role: 'Data Engineer',
+  role: 'Data Engineer & Data Scientist',
   /** Lo que responde `whoami` en la Terminal. */
   whoami: 'Entiendo qué está pasando y por qué, qué puede pasar y qué podemos cambiar para que pase algo distinto.',
   /** La dirección pública de la web (sin barra final). También va en wrangler.jsonc → SITE_URL. */
