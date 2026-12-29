@@ -42,11 +42,11 @@
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 780518
+        "bytes": 789617
       },
       {
         "name": "Svelte",
-        "bytes": 234911
+        "bytes": 240846
       },
       {
         "name": "JavaScript",
@@ -54,7 +54,7 @@
       },
       {
         "name": "Astro",
-        "bytes": 22431
+        "bytes": 22455
       },
       {
         "name": "CSS",

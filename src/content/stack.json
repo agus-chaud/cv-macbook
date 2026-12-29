@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-29",
   "repos": {
     "total": 28,
     "public": 24,
@@ -15,11 +15,14 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "ecommerce-dlt",
         "governance-databricks",
         "lead-scoring",
         "marketing-mix-modelling",
         "medallion-publicidad-databricks",
+        "people-analytics",
+        "pipeline-mercado",
         "rag-libro-agentes",
         "scoring-crediticio",
         "student-lakehouse"
@@ -33,6 +36,7 @@
       "since": 2026,
       "projects": [
         "este-portfolio",
+        "pipeline-mercado",
         "rag-libro-agentes"
       ]
     },
@@ -68,10 +72,13 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "governance-databricks",
         "lead-scoring",
         "marketing-mix-modelling",
         "medallion-publicidad-databricks",
+        "people-analytics",
+        "pipeline-mercado",
         "rag-libro-agentes",
         "scoring-crediticio",
         "student-lakehouse"
@@ -85,8 +92,11 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "lead-scoring",
         "marketing-mix-modelling",
+        "people-analytics",
+        "pipeline-mercado",
         "scoring-crediticio",
         "student-lakehouse"
       ]
@@ -99,8 +109,11 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "lead-scoring",
         "marketing-mix-modelling",
+        "people-analytics",
+        "pipeline-mercado",
         "rag-libro-agentes",
         "scoring-crediticio"
       ]
@@ -113,8 +126,11 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "lead-scoring",
         "marketing-mix-modelling",
+        "people-analytics",
+        "pipeline-mercado",
         "scoring-crediticio"
       ]
     },
@@ -126,8 +142,10 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "lead-scoring",
         "marketing-mix-modelling",
+        "pipeline-mercado",
         "scoring-crediticio"
       ]
     },
@@ -139,6 +157,7 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "lead-scoring",
         "marketing-mix-modelling",
         "scoring-crediticio"
@@ -151,6 +170,7 @@
       "repos": 7,
       "since": 2026,
       "projects": [
+        "demanda-retail",
         "lead-scoring",
         "scoring-crediticio"
       ]
@@ -231,7 +251,9 @@
       "category": "ml",
       "repos": 1,
       "since": 2026,
-      "projects": []
+      "projects": [
+        "demanda-retail"
+      ]
     },
     {
       "id": "nextjs",
@@ -240,6 +262,7 @@
       "repos": 2,
       "since": 2026,
       "projects": [
+        "pipeline-mercado",
         "rag-libro-agentes"
       ]
     },
@@ -250,6 +273,7 @@
       "repos": 2,
       "since": 2026,
       "projects": [
+        "pipeline-mercado",
         "rag-libro-agentes"
       ]
     },
@@ -279,7 +303,9 @@
       "category": "interfaz",
       "repos": 1,
       "since": 2026,
-      "projects": []
+      "projects": [
+        "pipeline-mercado"
+      ]
     },
     {
       "id": "svelte",
@@ -345,6 +371,7 @@
       "since": 2026,
       "projects": [
         "lead-scoring",
+        "pipeline-mercado",
         "rag-libro-agentes",
         "scoring-crediticio"
       ]
@@ -356,6 +383,8 @@
       "repos": 4,
       "since": 2026,
       "projects": [
+        "demanda-retail",
+        "people-analytics",
         "student-lakehouse"
       ]
     },
@@ -377,6 +406,7 @@
       "repos": 3,
       "since": 2026,
       "projects": [
+        "demanda-retail",
         "scoring-crediticio",
         "student-lakehouse"
       ]
@@ -488,7 +518,9 @@
       "category": "datos",
       "repos": 1,
       "since": 2026,
-      "projects": []
+      "projects": [
+        "pipeline-mercado"
+      ]
     },
     {
       "id": "claude-code",
@@ -498,12 +530,15 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "demanda-retail",
         "ecommerce-dlt",
         "este-portfolio",
         "governance-databricks",
         "lead-scoring",
         "marketing-mix-modelling",
         "medallion-publicidad-databricks",
+        "people-analytics",
+        "pipeline-mercado",
         "rag-libro-agentes",
         "scoring-crediticio",
         "student-lakehouse"
@@ -517,6 +552,7 @@
       "since": 2026,
       "projects": [
         "ab-testing-marketing",
+        "pipeline-mercado",
         "rag-libro-agentes"
       ]
     },
@@ -618,7 +654,8 @@
       "repos": 4,
       "since": 2026,
       "projects": [
-        "este-portfolio"
+        "este-portfolio",
+        "pipeline-mercado"
       ]
     },
     {
@@ -657,7 +694,9 @@
       "category": "publicacion",
       "repos": 1,
       "since": 2026,
-      "projects": []
+      "projects": [
+        "pipeline-mercado"
+      ]
     },
     {
       "id": "pytest",
@@ -667,6 +706,7 @@
       "since": 2026,
       "projects": [
         "lead-scoring",
+        "pipeline-mercado",
         "rag-libro-agentes"
       ]
     },
@@ -686,7 +726,9 @@
       "category": "calidad",
       "repos": 3,
       "since": 2026,
-      "projects": []
+      "projects": [
+        "pipeline-mercado"
+      ]
     },
     {
       "id": "eslint",
