@@ -35,6 +35,14 @@ for (const { locale, lang, title } of [
       await expect(page.getByTestId('welcome-contact')).toBeInViewport({ ratio: 1 });
     });
 
+    test('se ven cinco puntos a la vez, y el sexto asoma', async ({ page }) => {
+      await enter(page);
+      const items = page.getByTestId('welcome-list').getByRole('button');
+      await expect(items.nth(4)).toBeInViewport({ ratio: 1 });
+      await expect(items.nth(5)).toBeInViewport();
+      await expect(items.nth(5)).not.toBeInViewport({ ratio: 1 });
+    });
+
     test('la lista se desplaza hasta el último y los botones siguen a la vista', async ({ page }) => {
       await enter(page);
       const list = page.getByTestId('welcome-list');
