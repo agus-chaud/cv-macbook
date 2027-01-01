@@ -45,11 +45,11 @@
     "languages": [
       {
         "name": "Jupyter Notebook",
-        "bytes": 2783661
+        "bytes": 3365637
       },
       {
         "name": "Python",
-        "bytes": 38269
+        "bytes": 77725
       }
     ],
     "topics": [
@@ -63,6 +63,6 @@
       "showcase",
       "sql"
     ],
-    "license": null
+    "license": "MIT"
   }
 }

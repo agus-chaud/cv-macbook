@@ -1,26 +1,15 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2027-01-01",
   "repos": [
     {
-      "name": "RAG-libro-agentes",
-      "url": "https://github.com/agus-chaud/RAG-libro-agentes",
-      "description": "Chat with a technical book: answers stream with their source pages. RAG with LangChain, FAISS, FastAPI and Next.js, measured with a 10-question evaluation.",
-      "homepage": null,
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-21T15:01:39Z",
-      "archived": false
-    },
-    {
-      "name": "marketing-mix-modelling",
-      "url": "https://github.com/agus-chaud/marketing-mix-modelling",
-      "description": "Which marketing channels are worth the money? Bayesian marketing mix model on DuckDB + dbt. For a simulated neobank, its budget plan adds 227 sign-ups a week at the same spend.",
-      "homepage": null,
+      "name": "scoring-crediticio",
+      "url": "https://github.com/agus-chaud/scoring-crediticio",
+      "description": "Credit risk engine that estimates the expected loss of each loan (PD, EAD and LGD), with a FastAPI service and a live Streamlit dashboard.",
+      "homepage": "https://aa-scoring-crediticio.onrender.com",
       "language": "Jupyter Notebook",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-21T15:01:31Z",
+      "pushedAt": "2027-01-01T01:09:54Z",
       "archived": false
     },
     {
@@ -31,7 +20,29 @@
       "language": "Jupyter Notebook",
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-21T15:01:27Z",
+      "pushedAt": "2027-01-01T00:41:23Z",
+      "archived": false
+    },
+    {
+      "name": "marketing-mix-modelling",
+      "url": "https://github.com/agus-chaud/marketing-mix-modelling",
+      "description": "Which marketing channels are worth the money? Bayesian marketing mix model on DuckDB + dbt. For a simulated neobank, its budget plan adds 227 sign-ups a week at the same spend.",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2027-01-01T00:21:06Z",
+      "archived": false
+    },
+    {
+      "name": "RAG-libro-agentes",
+      "url": "https://github.com/agus-chaud/RAG-libro-agentes",
+      "description": "Chat with a technical book: answers stream with their source pages. RAG with LangChain, FAISS, FastAPI and Next.js, measured with a 10-question evaluation.",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-21T15:01:39Z",
       "archived": false
     },
     {
@@ -65,17 +76,6 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-01T15:49:52Z",
-      "archived": false
-    },
-    {
-      "name": "scoring-crediticio",
-      "url": "https://github.com/agus-chaud/scoring-crediticio",
-      "description": "Credit risk engine that estimates the expected loss of each loan (PD, EAD and LGD), with a FastAPI service and a live Streamlit dashboard.",
-      "homepage": "https://aa-scoring-crediticio.onrender.com",
-      "language": "Jupyter Notebook",
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-10-22T19:19:18Z",
       "archived": false
     }
   ]
